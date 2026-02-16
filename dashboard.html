@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David & Hallyne</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <img src="assets/casal.webp" alt="Casal" class="hero__bg">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__names">David & Hallyne</h1>
+      <p class="hero__place">Brasília, 18 de Outubro de 2026</p>
+    </div>
+  </header>
+
+
+  <section id="sobre" class="sobre reveal">
+    <div class="floral floral--left" aria-hidden="true"></div>
+    <div class="floral floral--right" aria-hidden="true"></div>
+
+    <div class="sobre__inner">
+      <div class="sobre__avatar">
+        <img src="../img/perfilNoiva.jpg" alt="" class="avatar-noiva" />
+        <img src="../img/perfilNoivo.jpg" alt=""  class="avatar-noivo" />
+      </div>
+
+      <h2 class="script-title">Vamos nos casar</h2>
+      <p class="sobre__texto">
+        Estamos nas nuvens e queremos compartilhar todo nosso amor com você!
+        Este site foi criado com carinho para reunir informações importantes.
+        Confirme sua presença, veja nossa lista de presentes e prepare-se para viver esse momento conosco.
+        Obrigado por fazer parte da nossa história. 💛
+      </p>
+    </div>
+  </section>
+
+
+  <section id="timer" class="timer deco-roses reveal">
+    <h2 class="section-title">Estamos contando os dias</h2>
+    <div class="timer__boxes">
+      <div class="tbox"><span id="dias">0</span><small>dias</small></div>
+      <div class="tbox"><span id="horas">0</span><small>horas</small></div>
+      <div class="tbox"><span id="minutos">0</span><small>minutos</small></div>
+      <div class="tbox"><span id="segundos">0</span><small>segundos</small></div>
+    </div>
+  </section>
+
+  <!-- PRESENTES -->
+  <section id="presentes" class="presentes deco-roses reveal">
+    <h2 class="section-title">Lista de Presentes</h2>
+
+    <div class="pres__grid">
+      <article class="gift">
+        <div class="gift__img">
+          <img src="../img/presente1.jpg" alt="Viagem Disney">
+        </div>
+        <h3>???</h3>
+        <button class="btn-secondary gift-open"
+                data-title="Viagem Disney"
+                data-img="../img/presente1.jpg"
+                data-id="disney">Presentear</button>
+      </article>
+
+      <article class="gift">
+        <div class="gift__img">
+          <img src="../img/presente2.jpg" alt="Viagem Montanhas">
+        </div>
+        <h3>???</h3>
+        <button class="btn-secondary gift-open"
+                data-title="Viagem Montanhas"
+                data-img="../img/presente2.jpg"
+                data-id="montanhas">Presentear</button>
+      </article>
+
+      <article class="gift">
+        <div class="gift__img">
+          <img src="../img/presente3.jpg" alt="Jantar Romântico">
+        </div>
+        <h3>???</h3>
+        <button class="btn-secondary gift-open"
+                data-title="Jantar Romântico"
+                data-img="../img/presente3.jpg"
+                data-id="jantar">Presentear</button>
+      </article>
+
+      <article class="gift">
+        <div class="gift__img">
+          <img src="../img/presente4.jpg" alt="Praia">
+        </div>
+        <h3>???</h3>
+        <button class="btn-secondary gift-open"
+                data-title="Praia"
+                data-img="../img/presente4.jpg"
+                data-id="praia">Presentear</button>
+      </article>
+
+      <article class="gift">
+        <div class="gift__img">
+          <img src="../img/presente5.jpg" alt="Kit Panelas">
+        </div>
+        <h3>???</h3>
+        <button class="btn-secondary gift-open"
+                data-title="Kit Panelas"
+                data-img="../img/presente5.jpg"
+                data-id="panelas">Presentear</button>
+      </article>
+
+      <article class="gift">
+        <div class="gift__img">
+          <img src="../img/presente6.jpg" alt="Cachorro">
+        </div>
+        <h3>???</h3>
+        <button class="btn-secondary gift-open"
+                data-title="Cachorro"
+                data-img="../img/presente6.jpg"
+                data-id="cachorro">Presentear</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- BOOK DE FOTOS -->
+  <section id="fotos" class="fotos deco-roses reveal">
+    <h2 class="section-title">Book de fotos</h2>
+
+    <div class="carousel" id="carousel">
+      <button class="car-btn prev" aria-label="Anterior">&#10094;</button>
+
+      <div class="car-track" id="carTrack">
+</div>
+
+
+      <button class="car-btn next" aria-label="Próximo">&#10095;</button>
+
+      <div class="car-dots" id="carDots"></div>
+
+      
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section id="local" class="local deco-roses reveal">
+    <h2 class="section-title">Local da Cerimônia & Recepção</h2>
+
+    <div class="local__wrap">
+      <div class="local__info">
+        <h3 class="local__name">???</h3>
+        <p class="local__addr">
+          ???<br>
+          ???
+        </p>
+        <a class="btn-secondary local__btn" target="_blank"
+          href="https://www.google.com/maps/dir/?api=1&destination=-23.561414,-46.655881">
+          Abrir no Google Maps
+        </a>
+      </div>
+
+      <div class="local__map">
+        <iframe
+          src=""
+          width="100%" height="100%" style="border:0;" allowfullscreen=""
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  
+    <!-- OVERLAY PRESENTE -->
+    <div id="giftOverlay" class="gift-overlay" aria-hidden="true">
+    <div class="gift-overlay__img"></div>
+
+    <div class="gift-overlay__content">
+        <h3 id="giftTitle"></h3>
+
+        <form id="formCotas" class="gift-cotas"></form>
+
+        <div class="gift-summary" id="giftSummary">
+        <span>Total selecionado: <strong id="giftTotal">R$ 0,00</strong></span>
+        <button type="button" id="btnConfirmarCotas" class="btn-secondary">Confirmar</button>
+        </div>
+
+        <button class="btn-secondary gift-close" type="button">Fechar</button>
+    </div>
+    </div>
+    
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
